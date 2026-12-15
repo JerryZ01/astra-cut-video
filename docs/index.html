@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111615">
+<title>问君 · Astra Cut 剪辑室</title>
+<style>
+:root{color-scheme:dark;--paper:#f4ecd9;--muted:#acae9f;--gold:#e1be83;--line:#363b36;--red:#d55a43}
+*{box-sizing:border-box}
+body{margin:0;background:#111514;color:var(--paper);font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1340px;margin:auto;padding:0 clamp(18px,4vw,65px) 2rem}
+header,footer,.track,.rule{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{height:80px;border-bottom:1px solid var(--line);margin-bottom:32px}
+header strong{font:700 17px Georgia,serif;letter-spacing:.18em}
+header strong:before{content:"";display:inline-block;width:11px;height:15px;background:var(--red);transform:skew(-23deg);margin-right:12px}
+a{color:var(--gold);text-underline-offset:5px}
+header a,footer a{text-decoration:none}
+a:hover{text-decoration:underline}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(325px,34%);gap:clamp(24px,4vw,62px)}
+video{width:100%;display:block;background:#000;aspect-ratio:11/8;max-height:calc(100svh - 190px);min-height:260px}
+.track,.rule,footer{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.track{margin:12px 0 24px}
+aside{min-width:0}
+.rule{letter-spacing:.1em;color:var(--gold)}
+h1{font:600 clamp(44px,5vw,68px)/1.3 "Songti SC","STSong","SimSun",serif;letter-spacing:.16em;margin:4px 0}
+p{margin:0 0 20px;color:#c9cabb;font-size:15px}
+nav{border-top:1px solid var(--line)}
+button{font:inherit;cursor:pointer;text-align:left;width:100%;display:grid;grid-template-columns:63px 1fr;gap:8px;padding:12px 8px;background:none;color:var(--paper);border:0;border-bottom:1px solid var(--line)}
+button[aria-current="true"]{background:#242821;box-shadow:inset 3px 0 var(--red)}
+button:hover{background:#2e332a}
+button:focus-visible{outline:2px solid var(--gold)}
+button time{font:14px/2 monospace;color:var(--gold);text-align:center}
+button b{font-weight:550}
+button small{display:block;font-size:13px;color:var(--muted);line-height:1.6}
+footer{margin-top:30px;border-top:1px solid var(--line);padding-top:18px;flex-wrap:wrap}
+@media(max-width:880px){article{grid-template-columns:1fr;gap:0}header{height:62px;margin-bottom:18px}video{min-height:0;max-height:61svh}.track{margin-bottom:16px}h1{font-size:42px}}
+</style>
+</head>
+<body><main>
+<header><strong>ASTRA CUT</strong><a href="https://github.com/JerryZ01/astra-cut-video">GitHub ↗</a></header>
+<article>
+<section aria-label="视频播放区">
+<video controls playsinline preload="metadata" poster="media/poster.jpg" aria-label="《问君》，含中文字幕" src="media/wenjun.mp4">浏览器无法播放。<a href="media/wenjun.mp4">打开 MP4</a></video>
+<div class="track"><span id="clock">00:00.00 / 01:02.72</span><span>25 FPS · 27 镜 · <a href="media/wenjun.mp4" download>保存 MP4</a></span></div>
+</section>
+<aside><div class="rule"><span>剪辑手记 / 01</span><span>大明王朝 1566</span></div>
+<h1>问君</h1>
+<p>嘉靖问，哪座山还在？<br>先别让海瑞回答。把镜头交给病榻上的人。</p>
+<nav aria-label="点按跳转到对应剪点">
+<button data-sec="0" aria-current="true"><time>00:00</time><span><b>谁在问，谁在听</b><small>三代同框，让观众先看懂座次。</small></span></button>
+<button data-sec="7.04"><time>00:07</time><span><b>称呼落在人脸上</b><small>皇上、王爷、世子。听一个名字，见一张脸。</small></span></button>
+<button data-sec="13.16"><time>00:13</time><span><b>一句话走出殿门</b><small>海瑞仍在说，画面先去找群臣。</small></span></button>
+<button data-sec="26.36"><time>00:26</time><span><b>殿里是个比方，堤上是人命</b><small>换到另一集，入水、拉绳、俯拍。</small></span></button>
+<button data-sec="39.92"><time>00:39</time><span><b>让后来发生的事先回答</b><small>病榻上的手，儿子读的诏，父亲的脸。</small></span></button>
+<button data-sec="54.76"><time>00:54</time><span><b>把最后一句留在雪里</b><small>声音留在殿中，孩子已经换上白衣。</small></span></button>
+</nav></aside>
+</article>
+<footer><span>JERRY · 原声混剪　/　视频及音乐不属于代码开源许可范围</span><a href="https://github.com/JerryZ01/astra-cut-video/blob/main/docs/wenjun.md">查看 27 镜逐镜表 ↗</a></footer>
+</main>
+<script>
+const film=document.querySelector('video'), marks=[...document.querySelectorAll('[data-sec]')];
+const clock=document.querySelector('#clock');
+function pad(num){return String(num).padStart(2,'0')}
+function draw(){
+ const t=film.currentTime;
+ const cs=Math.round(t*100);
+ clock.textContent=pad(Math.floor(cs/6000))+':'+pad(Math.floor(cs/100)%60)+'.'+pad(cs%100)+' / 01:02.72';
+ marks.forEach((m,i)=>m.setAttribute('aria-current',String(t>=Number(m.dataset.sec)&&(!marks[i+1]||t<Number(marks[i+1].dataset.sec)))));
+}
+marks.forEach(m=>m.addEventListener('click',()=>{
+ film.currentTime=Number(m.dataset.sec);
+ film.play().catch(()=>{film.focus()});
+ draw();
+}));
+film.addEventListener('timeupdate',draw);
+film.addEventListener('seeked',draw);
+</script>
+</body></html>

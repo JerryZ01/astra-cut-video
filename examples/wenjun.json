@@ -1,0 +1,781 @@
+{
+  "title": "问君",
+  "fps": 25,
+  "frames": 1568,
+  "sources": {
+    "1055": {
+      "file": "clips/ep46_1055.mp4",
+      "episode": "E46",
+      "offset_seconds": 1055
+    },
+    "1120": {
+      "file": "clips/ep46_1120.mp4",
+      "episode": "E46",
+      "offset_seconds": 1120
+    },
+    "1212": {
+      "file": "clips/ep46_1212.mp4",
+      "episode": "E46",
+      "offset_seconds": 1212
+    },
+    "1930": {
+      "file": "clips/ep46_1930.mp4",
+      "episode": "E46",
+      "offset_seconds": 1930
+    },
+    "2148": {
+      "file": "clips/ep03_2148.mp4",
+      "episode": "E03",
+      "offset_seconds": 2148
+    },
+    "2628": {
+      "file": "clips/ep46_2628.mp4",
+      "episode": "E46",
+      "offset_seconds": 2628
+    }
+  },
+  "video": [
+    {
+      "start": 0,
+      "clip": "1055",
+      "in_frame": 1112,
+      "center": 320,
+      "height": 347,
+      "top": 0,
+      "dissolve": 0,
+      "note": "先见三代同坐；裕王问话先入",
+      "end": 59,
+      "episode_in_seconds": 1099.48,
+      "episode_out_seconds": 1101.84,
+      "look": "hall"
+    },
+    {
+      "start": 59,
+      "clip": "1055",
+      "in_frame": 124,
+      "center": 266,
+      "height": 296,
+      "top": 0,
+      "dissolve": 0,
+      "note": "父亲开口，问题落在人身上",
+      "end": 166,
+      "episode_in_seconds": 1059.96,
+      "episode_out_seconds": 1064.24,
+      "look": "hall"
+    },
+    {
+      "start": 154,
+      "clip": "1055",
+      "in_frame": 699,
+      "center": 321,
+      "height": 285,
+      "top": 6,
+      "dissolve": 12,
+      "note": "海瑞抬眼接住问句",
+      "end": 176,
+      "episode_in_seconds": 1082.96,
+      "episode_out_seconds": 1083.84,
+      "look": "gate"
+    },
+    {
+      "start": 176,
+      "clip": "1055",
+      "in_frame": 525,
+      "center": 323,
+      "height": 296,
+      "top": 0,
+      "dissolve": 0,
+      "note": "皇上：看低头的嘉靖",
+      "end": 209,
+      "episode_in_seconds": 1076.0,
+      "episode_out_seconds": 1077.32,
+      "look": "hall"
+    },
+    {
+      "start": 209,
+      "clip": "1055",
+      "in_frame": 775,
+      "center": 266,
+      "height": 277,
+      "top": 7,
+      "dissolve": 0,
+      "note": "王爷：回到第一个发问的人",
+      "end": 238,
+      "episode_in_seconds": 1086.0,
+      "episode_out_seconds": 1087.16,
+      "look": "hall"
+    },
+    {
+      "start": 238,
+      "clip": "1055",
+      "in_frame": 930,
+      "center": 320,
+      "height": 276,
+      "top": 12,
+      "dissolve": 0,
+      "note": "世子：停住，不代替他回答",
+      "end": 282,
+      "episode_in_seconds": 1092.2,
+      "episode_out_seconds": 1093.96,
+      "look": "hall"
+    },
+    {
+      "start": 282,
+      "clip": "1055",
+      "in_frame": 871,
+      "center": 316,
+      "height": 296,
+      "top": 0,
+      "dissolve": 0,
+      "note": "正面海瑞说山，沿用原口型",
+      "end": 341,
+      "episode_in_seconds": 1089.84,
+      "episode_out_seconds": 1092.2,
+      "look": "gate"
+    },
+    {
+      "start": 329,
+      "clip": "1055",
+      "in_frame": 65,
+      "center": 320,
+      "height": 295,
+      "top": 0,
+      "dissolve": 12,
+      "note": "群臣：海瑞的声音过殿门",
+      "end": 388,
+      "episode_in_seconds": 1057.6,
+      "episode_out_seconds": 1059.96,
+      "look": "red"
+    },
+    {
+      "start": 388,
+      "clip": "1055",
+      "in_frame": 1008,
+      "center": 273,
+      "height": 284,
+      "top": 6,
+      "dissolve": 0,
+      "note": "回海瑞，重音落在江字",
+      "end": 472,
+      "episode_in_seconds": 1095.32,
+      "episode_out_seconds": 1098.68,
+      "look": "gate"
+    },
+    {
+      "start": 472,
+      "clip": "1055",
+      "in_frame": 1547,
+      "center": 320,
+      "height": 296,
+      "top": 0,
+      "dissolve": 0,
+      "note": "嘉靖问世子，三人同框，等回答",
+      "end": 522,
+      "episode_in_seconds": 1116.88,
+      "episode_out_seconds": 1118.88,
+      "look": "hall"
+    },
+    {
+      "start": 522,
+      "clip": "1120",
+      "in_frame": 40,
+      "center": 363,
+      "height": 296,
+      "top": 0,
+      "dissolve": 0,
+      "note": "小孩扭头接话，留神情",
+      "end": 612,
+      "episode_in_seconds": 1121.6,
+      "episode_out_seconds": 1125.2,
+      "look": "hall"
+    },
+    {
+      "start": 612,
+      "clip": "1120",
+      "in_frame": 130,
+      "center": 295,
+      "height": 294,
+      "top": 0,
+      "dissolve": 0,
+      "note": "似是而非，回嘉靖",
+      "end": 671,
+      "episode_in_seconds": 1125.2,
+      "episode_out_seconds": 1127.56,
+      "look": "hall"
+    },
+    {
+      "start": 659,
+      "clip": "2148",
+      "in_frame": 221,
+      "center": 333,
+      "height": 322,
+      "top": 23,
+      "dissolve": 12,
+      "note": "上一句尾音越入堤上，人扑入水中",
+      "end": 707,
+      "episode_in_seconds": 2156.84,
+      "episode_out_seconds": 2158.76,
+      "look": "river"
+    },
+    {
+      "start": 707,
+      "clip": "2148",
+      "in_frame": 269,
+      "center": 339,
+      "height": 322,
+      "top": 25,
+      "dissolve": 0,
+      "note": "顺着绳索反切，拍山而去",
+      "end": 753,
+      "episode_in_seconds": 2158.76,
+      "episode_out_seconds": 2160.6,
+      "look": "river"
+    },
+    {
+      "start": 753,
+      "clip": "2148",
+      "in_frame": 315,
+      "center": 304,
+      "height": 318,
+      "top": 30,
+      "dissolve": 0,
+      "note": "俯拍接上绳索，等水遮住人",
+      "end": 822,
+      "episode_in_seconds": 2160.6,
+      "episode_out_seconds": 2163.36,
+      "look": "foam"
+    },
+    {
+      "start": 810,
+      "clip": "1120",
+      "in_frame": 1088,
+      "center": 300,
+      "height": 294,
+      "top": 0,
+      "dissolve": 12,
+      "note": "江和山：叠回发问的人",
+      "end": 851,
+      "episode_in_seconds": 1163.52,
+      "episode_out_seconds": 1165.16,
+      "look": "hall"
+    },
+    {
+      "start": 851,
+      "clip": "1120",
+      "in_frame": 1129,
+      "center": 321,
+      "height": 288,
+      "top": 4,
+      "dissolve": 0,
+      "note": "又有什么关系：不看嘴，看海瑞垂眼",
+      "end": 922,
+      "episode_in_seconds": 1165.16,
+      "episode_out_seconds": 1168.0,
+      "look": "gate"
+    },
+    {
+      "start": 922,
+      "clip": "1212",
+      "in_frame": 400,
+      "center": 363,
+      "height": 295,
+      "top": 0,
+      "dissolve": 0,
+      "note": "回到龙椅，给看似稳固的山一个全貌",
+      "end": 1010,
+      "episode_in_seconds": 1228.0,
+      "episode_out_seconds": 1231.52,
+      "look": "hall"
+    },
+    {
+      "start": 998,
+      "clip": "1930",
+      "in_frame": 420,
+      "center": 338,
+      "height": 326,
+      "top": 10,
+      "dissolve": 12,
+      "note": "话未断，病榻上那只手先出现",
+      "end": 1071,
+      "episode_in_seconds": 1946.8,
+      "episode_out_seconds": 1949.72,
+      "look": "edict"
+    },
+    {
+      "start": 1061,
+      "clip": "1930",
+      "in_frame": 686,
+      "center": 344,
+      "height": 296,
+      "top": 0,
+      "dissolve": 10,
+      "note": "圣君贤主：儿子读到父亲留下的字",
+      "end": 1121,
+      "episode_in_seconds": 1957.44,
+      "episode_out_seconds": 1959.84,
+      "look": "edict"
+    },
+    {
+      "start": 1111,
+      "clip": "1930",
+      "in_frame": 523,
+      "center": 313,
+      "height": 337,
+      "top": 0,
+      "dissolve": 10,
+      "note": "哪座山还在：不拍龙椅，拍病榻",
+      "end": 1194,
+      "episode_in_seconds": 1950.92,
+      "episode_out_seconds": 1954.24,
+      "look": "edict"
+    },
+    {
+      "start": 1194,
+      "clip": "1212",
+      "in_frame": 714,
+      "center": 320,
+      "height": 296,
+      "top": 0,
+      "dissolve": 0,
+      "note": "回陛下，海瑞抬眼，停顿在他身上",
+      "end": 1234,
+      "episode_in_seconds": 1240.56,
+      "episode_out_seconds": 1242.16,
+      "look": "gate"
+    },
+    {
+      "start": 1226,
+      "clip": "1212",
+      "in_frame": 795,
+      "center": 318,
+      "height": 229,
+      "top": 15,
+      "dissolve": 8,
+      "note": "都在：同轴收紧，删去一截沉默",
+      "end": 1266,
+      "episode_in_seconds": 1243.8,
+      "episode_out_seconds": 1245.4,
+      "look": "gate"
+    },
+    {
+      "start": 1266,
+      "clip": "1212",
+      "in_frame": 869,
+      "center": 374,
+      "height": 241,
+      "top": 20,
+      "dissolve": 0,
+      "note": "反问，切到嘉靖前倾",
+      "end": 1317,
+      "episode_in_seconds": 1246.76,
+      "episode_out_seconds": 1248.8,
+      "look": "hall"
+    },
+    {
+      "start": 1317,
+      "clip": "1212",
+      "in_frame": 920,
+      "center": 318,
+      "height": 269,
+      "top": 0,
+      "dissolve": 0,
+      "note": "在史册里，给海瑞留住正脸",
+      "end": 1381,
+      "episode_in_seconds": 1248.8,
+      "episode_out_seconds": 1251.36,
+      "look": "gate"
+    },
+    {
+      "start": 1369,
+      "clip": "2628",
+      "in_frame": 3,
+      "center": 275,
+      "height": 338,
+      "top": 0,
+      "dissolve": 12,
+      "note": "从黄衣世子到白衣世子，孩子低头",
+      "end": 1430,
+      "episode_in_seconds": 2628.12,
+      "episode_out_seconds": 2630.56,
+      "look": "snow"
+    },
+    {
+      "start": 1430,
+      "clip": "2628",
+      "in_frame": 476,
+      "center": 375,
+      "height": 343,
+      "top": 0,
+      "dissolve": 0,
+      "note": "在人心里，雪中仰头；叮嘱只留声音",
+      "end": 1568,
+      "episode_in_seconds": 2647.04,
+      "episode_out_seconds": 2652.56,
+      "look": "snow"
+    }
+  ],
+  "audio": [
+    {
+      "start": 0,
+      "end": 171,
+      "clip": "1055",
+      "in_frame": 65,
+      "db": -1.5,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "既说大明的江山 / 又说皇上与我们都是一个山字 / 那江是谁？",
+      "episode_in_seconds": 1057.6,
+      "episode_out_seconds": 1064.44
+    },
+    {
+      "start": 166,
+      "end": 400,
+      "clip": "1055",
+      "in_frame": 755,
+      "db": 0.7,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "皇上、王爷、世子 / 就是大明江山的山 / 群臣和百姓",
+      "episode_in_seconds": 1085.2,
+      "episode_out_seconds": 1094.56
+    },
+    {
+      "start": 396,
+      "end": 479,
+      "clip": "1055",
+      "in_frame": 1016,
+      "db": 0.5,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "才是大明江山的江",
+      "episode_in_seconds": 1095.64,
+      "episode_out_seconds": 1098.96
+    },
+    {
+      "start": 472,
+      "end": 523,
+      "clip": "1055",
+      "in_frame": 1547,
+      "db": 0.2,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "你以为他说得对吗？",
+      "episode_in_seconds": 1116.88,
+      "episode_out_seconds": 1118.92
+    },
+    {
+      "start": 520,
+      "end": 684,
+      "clip": "1120",
+      "in_frame": 38,
+      "db": -1.9,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "回皇爷爷的话 / 臣觉着他说得好像有些道理 / 似是而非",
+      "episode_in_seconds": 1121.52,
+      "episode_out_seconds": 1128.08
+    },
+    {
+      "start": 678,
+      "end": 900,
+      "clip": "1120",
+      "in_frame": 956,
+      "db": -2.3,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "江水滔滔，拍山而去 / 江和山 / 又有什么关系？",
+      "episode_in_seconds": 1158.24,
+      "episode_out_seconds": 1167.12
+    },
+    {
+      "start": 897,
+      "end": 940,
+      "clip": "1212",
+      "in_frame": 328,
+      "db": 0.6,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "朕问你",
+      "episode_in_seconds": 1225.12,
+      "episode_out_seconds": 1226.84
+    },
+    {
+      "start": 935,
+      "end": 1009,
+      "clip": "1212",
+      "in_frame": 413,
+      "db": -0.5,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "既然为君的是山",
+      "episode_in_seconds": 1228.52,
+      "episode_out_seconds": 1231.48
+    },
+    {
+      "start": 1004,
+      "end": 1142,
+      "clip": "1212",
+      "in_frame": 499,
+      "db": 0.5,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "你说的 / 这些圣君贤主",
+      "episode_in_seconds": 1231.96,
+      "episode_out_seconds": 1237.48
+    },
+    {
+      "start": 1135,
+      "end": 1235,
+      "clip": "1212",
+      "in_frame": 655,
+      "db": 0,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "哪座山还在？ / 回陛下",
+      "episode_in_seconds": 1238.2,
+      "episode_out_seconds": 1242.2
+    },
+    {
+      "start": 1230,
+      "end": 1276,
+      "clip": "1212",
+      "in_frame": 799,
+      "db": 1.3,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "都在",
+      "episode_in_seconds": 1243.96,
+      "episode_out_seconds": 1245.8
+    },
+    {
+      "start": 1273,
+      "end": 1390,
+      "clip": "1212",
+      "in_frame": 876,
+      "db": 0.7,
+      "fade_in": 0.065,
+      "fade_out": 0.095,
+      "role": "同期",
+      "note": "在哪里？ / 在史册里",
+      "episode_in_seconds": 1247.04,
+      "episode_out_seconds": 1251.72
+    },
+    {
+      "start": 1385,
+      "end": 1487,
+      "clip": "1212",
+      "in_frame": 1009,
+      "db": 1,
+      "fade_in": 0.1,
+      "fade_out": 0.32,
+      "role": "同期",
+      "note": "在人心里",
+      "episode_in_seconds": 1252.36,
+      "episode_out_seconds": 1256.44
+    },
+    {
+      "start": 1483,
+      "end": 1568,
+      "clip": "1212",
+      "in_frame": 1825,
+      "db": -1.2,
+      "fade_in": 0.11,
+      "fade_out": 0.35,
+      "role": "同期",
+      "note": "你们要把这句话记住了 / 是",
+      "episode_in_seconds": 1285.0,
+      "episode_out_seconds": 1288.4
+    }
+  ],
+  "dialogue": [
+    [
+      3,
+      46,
+      "既说大明的江山"
+    ],
+    [
+      52,
+      114,
+      "又说皇上与我们都是一个山字"
+    ],
+    [
+      137,
+      168,
+      "那江是谁？"
+    ],
+    [
+      169,
+      256,
+      "皇上、王爷、世子"
+    ],
+    [
+      287,
+      346,
+      "就是大明江山的山"
+    ],
+    [
+      354,
+      399,
+      "群臣和百姓"
+    ],
+    [
+      405,
+      471,
+      "才是大明江山的江"
+    ],
+    [
+      479,
+      521,
+      "你以为他说得对吗？"
+    ],
+    [
+      522,
+      555,
+      "回皇爷爷的话"
+    ],
+    [
+      558,
+      611,
+      "臣觉着他说得好像有些道理"
+    ],
+    [
+      631,
+      679,
+      "似是而非"
+    ],
+    [
+      687,
+      765,
+      "江水滔滔，拍山而去"
+    ],
+    [
+      804,
+      846,
+      "江和山"
+    ],
+    [
+      848,
+      894,
+      "又有什么关系？"
+    ],
+    [
+      904,
+      932,
+      "朕问你"
+    ],
+    [
+      943,
+      996,
+      "既然为君的是山"
+    ],
+    [
+      1007,
+      1037,
+      "你说的"
+    ],
+    [
+      1063,
+      1136,
+      "这些圣君贤主"
+    ],
+    [
+      1145,
+      1190,
+      "哪座山还在？"
+    ],
+    [
+      1195,
+      1229,
+      "回陛下"
+    ],
+    [
+      1240,
+      1273,
+      "都在"
+    ],
+    [
+      1282,
+      1311,
+      "在哪里？"
+    ],
+    [
+      1339,
+      1379,
+      "在史册里"
+    ],
+    [
+      1427,
+      1476,
+      "在人心里"
+    ],
+    [
+      1489,
+      1539,
+      "你们要把这句话记住了"
+    ],
+    [
+      1541,
+      1563,
+      "是"
+    ]
+  ],
+  "quotes": [
+    [
+      1,
+      123,
+      "江山二字",
+      "谁是江，谁是山？",
+      "A realm of rivers and mountains",
+      "Who is the river? Who is the mountain?"
+    ],
+    [
+      345,
+      473,
+      "殿上坐着三代人",
+      "殿外才是江",
+      "Three generations sit in the hall.",
+      "The river runs outside."
+    ],
+    [
+      633,
+      765,
+      "殿里是个比方",
+      "堤上是人命",
+      "A figure of speech at court.",
+      "A matter of life and death on the bank."
+    ],
+    [
+      983,
+      1119,
+      "问的是前人",
+      "念的是身后",
+      "He asks about kings long gone.",
+      "He wonders how he will be remembered."
+    ],
+    [
+      1326,
+      1449,
+      "听这话的孩子",
+      "后来也成了山",
+      "The child who listened that day",
+      "would one day be the mountain."
+    ]
+  ],
+  "pack": {
+    "series": "大明王朝",
+    "series_en": "Great Ming Empire",
+    "title_en": "THE EMPEROR’S QUESTION",
+    "seal": "大明"
+  }
+}

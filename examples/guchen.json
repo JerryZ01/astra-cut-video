@@ -1,0 +1,1516 @@
+{
+  "title": "孤臣",
+  "pack": {
+    "series": "大明王朝",
+    "series_en": "Great Ming Empire",
+    "title_en": "A LONE VOICE",
+    "seal": "大明"
+  },
+  "fps": 25,
+  "frames": 2316,
+  "width": 1980,
+  "height": 1440,
+  "sources": {
+    "38_0529": {
+      "file": "clips/ep38_0529.mp4",
+      "episode": "E38",
+      "offset_seconds": 529
+    },
+    "39_1170": {
+      "file": "clips/ep39_1170.mp4",
+      "episode": "E39",
+      "offset_seconds": 1170
+    },
+    "39_1280": {
+      "file": "clips/ep39_1280.mp4",
+      "episode": "E39",
+      "offset_seconds": 1280
+    },
+    "39_1370": {
+      "file": "clips/ep39_1370.mp4",
+      "episode": "E39",
+      "offset_seconds": 1370
+    },
+    "39_1512": {
+      "file": "clips/ep39_1512.mp4",
+      "episode": "E39",
+      "offset_seconds": 1512
+    },
+    "39_1592": {
+      "file": "clips/ep39_1592.mp4",
+      "episode": "E39",
+      "offset_seconds": 1592
+    },
+    "40_1459": {
+      "file": "clips/ep40_1459.mp4",
+      "episode": "E40",
+      "offset_seconds": 1459
+    },
+    "40_1557": {
+      "file": "clips/ep40_1557.mp4",
+      "episode": "E40",
+      "offset_seconds": 1557
+    },
+    "41_0105": {
+      "file": "clips/ep41_0105.mp4",
+      "episode": "E41",
+      "offset_seconds": 105
+    },
+    "41_0192": {
+      "file": "clips/ep41_0192.mp4",
+      "episode": "E41",
+      "offset_seconds": 192
+    },
+    "41_0428": {
+      "file": "clips/ep41_0428.mp4",
+      "episode": "E41",
+      "offset_seconds": 428
+    },
+    "41_0590": {
+      "file": "clips/ep41_0590.mp4",
+      "episode": "E41",
+      "offset_seconds": 590
+    },
+    "41_0818": {
+      "file": "clips/ep41_0818.mp4",
+      "episode": "E41",
+      "offset_seconds": 818
+    },
+    "41_0910": {
+      "file": "clips/ep41_0910.mp4",
+      "episode": "E41",
+      "offset_seconds": 910
+    },
+    "42_2260": {
+      "file": "clips/ep42_2260.mp4",
+      "episode": "E42",
+      "offset_seconds": 2260
+    },
+    "43_1770": {
+      "file": "clips/ep43_1770.mp4",
+      "episode": "E43",
+      "offset_seconds": 1770
+    },
+    "44_1550": {
+      "file": "clips/ep44_1550.mp4",
+      "episode": "E44",
+      "offset_seconds": 1550
+    },
+    "44_1660": {
+      "file": "clips/ep44_1660.mp4",
+      "episode": "E44",
+      "offset_seconds": 1660
+    },
+    "44_1790": {
+      "file": "clips/ep44_1790.mp4",
+      "episode": "E44",
+      "offset_seconds": 1790
+    },
+    "44_1882": {
+      "file": "clips/ep44_1882.mp4",
+      "episode": "E44",
+      "offset_seconds": 1882
+    },
+    "45_0330": {
+      "file": "clips/ep45_0330.mp4",
+      "episode": "E45",
+      "offset_seconds": 330
+    }
+  },
+  "audio": [
+    {
+      "start": 0,
+      "end": 100,
+      "clip": "41_0818",
+      "in_frame": 2275,
+      "db": 5.3,
+      "fade_in": 0.035,
+      "fade_out": 0.045,
+      "role": "对白",
+      "note": "嘉靖逼问，黄锦答：没有人指使海瑞"
+    },
+    {
+      "start": 100,
+      "end": 175,
+      "clip": "41_0910",
+      "in_frame": 75,
+      "db": -0.7,
+      "fade_in": 0.05,
+      "fade_out": 0.28,
+      "role": "对白",
+      "note": "皇帝再问，问题随风雪进入海瑞眼中"
+    },
+    {
+      "start": 175,
+      "end": 333,
+      "clip": "39_1280",
+      "in_frame": 745,
+      "db": 0.6,
+      "fade_in": 0.06,
+      "fade_out": 0.12,
+      "role": "对白",
+      "note": "海瑞问活着的百姓夜里睡在哪里"
+    },
+    {
+      "start": 333,
+      "end": 446,
+      "clip": "39_1280",
+      "in_frame": 903,
+      "db": 0.35,
+      "fade_in": 0.035,
+      "fade_out": 0.16,
+      "role": "对白",
+      "note": "大兴知县为难"
+    },
+    {
+      "start": 446,
+      "end": 618,
+      "clip": "39_1280",
+      "in_frame": 2063,
+      "db": 0.25,
+      "fade_in": 0.09,
+      "fade_out": 0.22,
+      "role": "对白",
+      "note": "从子民问到父母和儿女"
+    },
+    {
+      "start": 618,
+      "end": 723,
+      "clip": "39_1512",
+      "in_frame": 1253,
+      "db": 2.2,
+      "fade_in": 0.06,
+      "fade_out": 0.12,
+      "role": "对白",
+      "note": "赶回家过年，第一次说不孝"
+    },
+    {
+      "start": 723,
+      "end": 822,
+      "clip": "40_1459",
+      "in_frame": 1701,
+      "db": 5.8,
+      "fade_in": 0.06,
+      "fade_out": 0.12,
+      "role": "对白",
+      "note": "向李时珍述大兴见闻，回到风雪中那双手"
+    },
+    {
+      "start": 822,
+      "end": 874,
+      "clip": "40_1557",
+      "in_frame": 989,
+      "db": 3.3,
+      "fade_in": 0.18,
+      "fade_out": 0.32,
+      "role": "对白",
+      "note": "李时珍开口劝他上疏"
+    },
+    {
+      "start": 874,
+      "end": 993,
+      "clip": "41_0105",
+      "in_frame": 648,
+      "db": 7.5,
+      "fade_in": 0.22,
+      "fade_out": 0.26,
+      "role": "对白",
+      "note": "海瑞低声叮嘱有孕的妻子"
+    },
+    {
+      "start": 993,
+      "end": 1050,
+      "clip": "41_0105",
+      "in_frame": 1713,
+      "db": 6.5,
+      "fade_in": 0.14,
+      "fade_out": 0.2,
+      "role": "对白",
+      "note": "第二声不孝，临别再拜"
+    },
+    {
+      "start": 1050,
+      "end": 1261,
+      "clip": "41_0818",
+      "in_frame": 957,
+      "db": 8.2,
+      "fade_in": 0.1,
+      "fade_out": 0.18,
+      "role": "对白",
+      "note": "黄锦：送走家人，备好棺材，这是死谏"
+    },
+    {
+      "start": 1261,
+      "end": 1375,
+      "clip": "42_2260",
+      "in_frame": 2081,
+      "db": 0.2,
+      "fade_in": 0.06,
+      "fade_out": 0.12,
+      "role": "对白",
+      "note": "海瑞在会审时亲口回答"
+    },
+    {
+      "start": 1375,
+      "end": 1468,
+      "clip": "42_2260",
+      "in_frame": 2263,
+      "db": 2,
+      "fade_in": 0.12,
+      "fade_out": 0.12,
+      "role": "对白",
+      "note": "一是江山社稷"
+    },
+    {
+      "start": 1468,
+      "end": 1608,
+      "clip": "42_2260",
+      "in_frame": 2356,
+      "db": 1.3,
+      "fade_in": 0.09,
+      "fade_out": 0.18,
+      "role": "对白",
+      "note": "二是天下苍生"
+    },
+    {
+      "start": 1608,
+      "end": 1707,
+      "clip": "44_1882",
+      "in_frame": 111,
+      "db": 4.8,
+      "fade_in": 0.06,
+      "fade_out": 0.12,
+      "role": "对白",
+      "note": "王用汲在狱中问起海母和海妻"
+    },
+    {
+      "start": 1707,
+      "end": 1861,
+      "clip": "45_0330",
+      "in_frame": 888,
+      "db": 1.2,
+      "fade_in": 0.18,
+      "fade_out": 0.08,
+      "role": "对白",
+      "note": "与上句交叉，朝廷收到雷州的消息"
+    },
+    {
+      "start": 1861,
+      "end": 1941,
+      "clip": "45_0330",
+      "in_frame": 1070,
+      "db": 2.1,
+      "fade_in": 0.06,
+      "fade_out": 0.12,
+      "role": "对白",
+      "note": "官府因海瑞是罪臣"
+    },
+    {
+      "start": 1941,
+      "end": 1996,
+      "clip": "45_0330",
+      "in_frame": 1209,
+      "db": 3.8,
+      "fade_in": 0.06,
+      "fade_out": 0.12,
+      "role": "对白",
+      "note": "只留具体后果：不能给她派郎中"
+    },
+    {
+      "start": 1996,
+      "end": 2114,
+      "clip": "45_0330",
+      "in_frame": 1408,
+      "db": 3.6,
+      "fade_in": 0.06,
+      "fade_out": 0.12,
+      "role": "对白",
+      "note": "母子都未能保住，留停顿，不借海瑞表情假作闻讯"
+    },
+    {
+      "start": 2114,
+      "end": 2233,
+      "clip": "44_1882",
+      "in_frame": 217,
+      "db": 4.2,
+      "fade_in": 0.24,
+      "fade_out": 0.32,
+      "role": "对白",
+      "note": "回到原先的酒桌，王用汲的祝愿"
+    },
+    {
+      "start": 122,
+      "end": 237,
+      "clip": "39_1280",
+      "in_frame": 244,
+      "db": -9,
+      "fade_in": 0.86,
+      "fade_out": 1.1,
+      "role": "环境",
+      "note": "问句落下，风声提前轻入"
+    },
+    {
+      "start": 431,
+      "end": 489,
+      "clip": "39_1280",
+      "in_frame": 289,
+      "db": -13,
+      "fade_in": 0.39,
+      "fade_out": 0.47,
+      "role": "环境",
+      "note": "同一处风声遮住雪中对话跳切"
+    },
+    {
+      "start": 962,
+      "end": 1007,
+      "clip": "41_0105",
+      "in_frame": 760,
+      "db": 1,
+      "fade_in": 0.24,
+      "fade_out": 0.36,
+      "role": "环境",
+      "note": "手抚衣料的轻响"
+    },
+    {
+      "start": 1026,
+      "end": 1061,
+      "clip": "41_0105",
+      "in_frame": 1992,
+      "db": -0.5,
+      "fade_in": 0.2,
+      "fade_out": 0.25,
+      "role": "环境",
+      "note": "膝盖落地，接告别"
+    },
+    {
+      "start": 1290,
+      "end": 1359,
+      "clip": "41_0428",
+      "in_frame": 1530,
+      "db": -5.4,
+      "fade_in": 0.42,
+      "fade_out": 0.52,
+      "role": "环境",
+      "note": "封缄，纸的响动"
+    },
+    {
+      "start": 1601,
+      "end": 1634,
+      "clip": "44_1882",
+      "in_frame": 38,
+      "db": -2,
+      "fade_in": 0.16,
+      "fade_out": 0.3,
+      "role": "环境",
+      "note": "狱窗里静下来"
+    },
+    {
+      "start": 2224,
+      "end": 2265,
+      "clip": "44_1882",
+      "in_frame": 499,
+      "db": 2.8,
+      "fade_in": 0.16,
+      "fade_out": 0.32,
+      "role": "环境",
+      "note": "饮酒时轻微衣声，最后两秒只留独立尾奏"
+    }
+  ],
+  "video": [
+    {
+      "start": 0,
+      "clip": "42_2260",
+      "in_frame": 345,
+      "height": 239,
+      "center": 247,
+      "top": 0,
+      "look": "red",
+      "note": "一声追问时，先见海瑞站在一众官服中",
+      "dissolve": 0,
+      "end": 29
+    },
+    {
+      "start": 29,
+      "clip": "41_0818",
+      "in_frame": 2304,
+      "height": 276,
+      "center": 309,
+      "top": 0,
+      "look": "hall",
+      "note": "海瑞二字落在皇帝嘴边",
+      "dissolve": 0,
+      "end": 47
+    },
+    {
+      "start": 47,
+      "clip": "41_0818",
+      "in_frame": 2322,
+      "height": 287,
+      "center": 343,
+      "top": 0,
+      "look": "red",
+      "note": "黄锦抬眼否认有主使",
+      "dissolve": 0,
+      "end": 100
+    },
+    {
+      "start": 100,
+      "clip": "41_0910",
+      "in_frame": 75,
+      "height": 283,
+      "center": 252,
+      "top": 0,
+      "look": "hall",
+      "note": "同一个问句变成厉声反诘",
+      "dissolve": 0,
+      "end": 141
+    },
+    {
+      "start": 133,
+      "clip": "38_0529",
+      "in_frame": 2492,
+      "height": 342,
+      "center": 320,
+      "top": 0,
+      "look": "snow",
+      "note": "从殿内切到雪中的宫阶，雪落在两处",
+      "dissolve": 8,
+      "end": 163
+    },
+    {
+      "start": 163,
+      "clip": "39_1170",
+      "in_frame": 353,
+      "height": 293,
+      "center": 256,
+      "top": 0,
+      "look": "snow",
+      "note": "从高处的宫阶，落到城外的粥棚",
+      "dissolve": 0,
+      "end": 192
+    },
+    {
+      "start": 192,
+      "clip": "39_1170",
+      "in_frame": 49,
+      "height": 336,
+      "center": 329,
+      "top": 0,
+      "look": "snow",
+      "note": "活着的人，贴近抱成团的难民",
+      "dissolve": 0,
+      "end": 229
+    },
+    {
+      "start": 229,
+      "clip": "39_1170",
+      "in_frame": 870,
+      "height": 289,
+      "center": 327,
+      "top": 0,
+      "look": "snow",
+      "note": "粥棚后的米袋和人手",
+      "dissolve": 0,
+      "end": 264
+    },
+    {
+      "start": 264,
+      "clip": "39_1280",
+      "in_frame": 834,
+      "height": 276,
+      "center": 343,
+      "top": 0,
+      "look": "snow",
+      "note": "问夜宿时，回到海瑞近景",
+      "dissolve": 0,
+      "end": 333
+    },
+    {
+      "start": 333,
+      "clip": "39_1280",
+      "in_frame": 903,
+      "height": 284,
+      "center": 320,
+      "top": 0,
+      "look": "snow",
+      "note": "县令摊手，保留同场问答",
+      "dissolve": 0,
+      "end": 396
+    },
+    {
+      "start": 396,
+      "clip": "39_1170",
+      "in_frame": 1831,
+      "height": 340,
+      "center": 313,
+      "top": 0,
+      "look": "snow",
+      "note": "让他口中的这么多人入画",
+      "dissolve": 0,
+      "end": 444
+    },
+    {
+      "start": 444,
+      "clip": "39_1170",
+      "in_frame": 1153,
+      "height": 340,
+      "center": 320,
+      "top": 0,
+      "look": "snow",
+      "note": "子民二字，切到屋檐下的人群",
+      "dissolve": 0,
+      "end": 487
+    },
+    {
+      "start": 487,
+      "clip": "39_1280",
+      "in_frame": 2098,
+      "height": 283,
+      "center": 350,
+      "top": 0,
+      "look": "snow",
+      "note": "被问者沉默",
+      "dissolve": 0,
+      "end": 519
+    },
+    {
+      "start": 519,
+      "clip": "39_1280",
+      "in_frame": 2136,
+      "height": 281,
+      "center": 304,
+      "top": 0,
+      "look": "snow",
+      "note": "海瑞向他逼近，质问落在脸上",
+      "dissolve": 0,
+      "end": 575
+    },
+    {
+      "start": 567,
+      "clip": "39_1512",
+      "in_frame": 1119,
+      "height": 294,
+      "center": 289,
+      "top": 0,
+      "look": "hall",
+      "note": "说父母时先见他自己的母亲手里那一团棉絮",
+      "dissolve": 8,
+      "end": 609
+    },
+    {
+      "start": 609,
+      "clip": "39_1512",
+      "in_frame": 732,
+      "height": 336,
+      "center": 324,
+      "top": 0,
+      "look": "gate",
+      "note": "织机旁妻子闻声抬头",
+      "dissolve": 0,
+      "end": 634
+    },
+    {
+      "start": 634,
+      "clip": "39_1512",
+      "in_frame": 1269,
+      "height": 286,
+      "center": 245,
+      "top": 0,
+      "look": "gate",
+      "note": "第一次儿子不孝，回家晚了",
+      "dissolve": 0,
+      "end": 711
+    },
+    {
+      "start": 711,
+      "clip": "39_1512",
+      "in_frame": 1357,
+      "height": 286,
+      "center": 352,
+      "top": 0,
+      "look": "hall",
+      "note": "母亲只看见他身上的污泥",
+      "dissolve": 0,
+      "end": 753
+    },
+    {
+      "start": 743,
+      "clip": "39_1170",
+      "in_frame": 2414,
+      "height": 338,
+      "center": 311,
+      "top": 0,
+      "look": "snow",
+      "note": "说救人，闪回他在雪地里俯身",
+      "dissolve": 10,
+      "end": 782
+    },
+    {
+      "start": 782,
+      "clip": "39_1170",
+      "in_frame": 2465,
+      "height": 335,
+      "center": 320,
+      "top": 0,
+      "look": "snow",
+      "note": "从面孔切到膝盖和手",
+      "dissolve": 0,
+      "end": 824
+    },
+    {
+      "start": 814,
+      "clip": "40_1557",
+      "in_frame": 981,
+      "height": 292,
+      "center": 320,
+      "top": 0,
+      "look": "gate",
+      "note": "雪地收在烛火里，只听一声上疏吧",
+      "dissolve": 10,
+      "end": 860
+    },
+    {
+      "start": 860,
+      "clip": "41_0105",
+      "in_frame": 526,
+      "height": 316,
+      "center": 345,
+      "top": 0,
+      "look": "gate",
+      "note": "亭下妻子等待他说话",
+      "dissolve": 0,
+      "end": 904
+    },
+    {
+      "start": 904,
+      "clip": "41_0105",
+      "in_frame": 678,
+      "height": 287,
+      "center": 280,
+      "top": 0,
+      "look": "gate",
+      "note": "有了身孕，短暂迟疑后才开口",
+      "dissolve": 0,
+      "end": 986
+    },
+    {
+      "start": 986,
+      "clip": "41_0105",
+      "in_frame": 760,
+      "height": 334,
+      "center": 317,
+      "top": 0,
+      "look": "hall",
+      "note": "这双手放在妻子腹前",
+      "dissolve": 0,
+      "end": 1006
+    },
+    {
+      "start": 1006,
+      "clip": "41_0105",
+      "in_frame": 1726,
+      "height": 286,
+      "center": 303,
+      "top": 0,
+      "look": "gate",
+      "note": "第二声不孝，换成送别",
+      "dissolve": 0,
+      "end": 1030
+    },
+    {
+      "start": 1030,
+      "clip": "41_0105",
+      "in_frame": 1996,
+      "height": 337,
+      "center": 312,
+      "top": 0,
+      "look": "hall",
+      "note": "从跪下的动作切到桥上行礼",
+      "dissolve": 0,
+      "end": 1055
+    },
+    {
+      "start": 1055,
+      "clip": "41_0192",
+      "in_frame": 563,
+      "height": 340,
+      "center": 318,
+      "top": 0,
+      "look": "gate",
+      "note": "送走家人，桥上长揖，留出一整个动作",
+      "dissolve": 0,
+      "end": 1131
+    },
+    {
+      "start": 1131,
+      "clip": "41_0428",
+      "in_frame": 1265,
+      "height": 324,
+      "center": 300,
+      "top": 0,
+      "look": "gate",
+      "note": "灯下独对长疏",
+      "dissolve": 0,
+      "end": 1156
+    },
+    {
+      "start": 1156,
+      "clip": "41_0428",
+      "in_frame": 1037,
+      "height": 342,
+      "center": 321,
+      "top": 0,
+      "look": "edict",
+      "note": "密密的字，接黄锦惊呼",
+      "dissolve": 0,
+      "end": 1179
+    },
+    {
+      "start": 1179,
+      "clip": "41_0818",
+      "in_frame": 1086,
+      "height": 286,
+      "center": 297,
+      "top": 0,
+      "look": "red",
+      "note": "黄锦说死谏，令殿内的气氛骤变",
+      "dissolve": 0,
+      "end": 1234
+    },
+    {
+      "start": 1234,
+      "clip": "41_0818",
+      "in_frame": 97,
+      "height": 322,
+      "center": 333,
+      "top": 0,
+      "look": "hall",
+      "note": "皇帝挥袖后定住，给声画留出半拍",
+      "dissolve": 0,
+      "end": 1265
+    },
+    {
+      "start": 1265,
+      "clip": "42_2260",
+      "in_frame": 2085,
+      "height": 286,
+      "center": 323,
+      "top": 0,
+      "look": "red",
+      "note": "先让海瑞的声音穿过问官，随即见他",
+      "dissolve": 0,
+      "end": 1304
+    },
+    {
+      "start": 1304,
+      "clip": "41_0428",
+      "in_frame": 1568,
+      "height": 336,
+      "center": 318,
+      "top": 0,
+      "look": "edict",
+      "note": "上这道疏，封缄",
+      "dissolve": 0,
+      "end": 1336
+    },
+    {
+      "start": 1336,
+      "clip": "41_0590",
+      "in_frame": 2102,
+      "height": 291,
+      "center": 255,
+      "top": 0,
+      "look": "edict",
+      "note": "疏上只有一个名字",
+      "dissolve": 0,
+      "end": 1372
+    },
+    {
+      "start": 1372,
+      "clip": "42_2260",
+      "in_frame": 1792,
+      "height": 292,
+      "center": 320,
+      "top": 0,
+      "look": "red",
+      "note": "满堂朱紫中间的一袭布衣",
+      "dissolve": 0,
+      "end": 1418
+    },
+    {
+      "start": 1418,
+      "clip": "42_2260",
+      "in_frame": 2306,
+      "height": 282,
+      "center": 298,
+      "top": 0,
+      "look": "red",
+      "note": "一是江山社稷",
+      "dissolve": 0,
+      "end": 1461
+    },
+    {
+      "start": 1461,
+      "clip": "41_0590",
+      "in_frame": 668,
+      "height": 290,
+      "center": 320,
+      "top": 0,
+      "look": "hall",
+      "note": "众臣朝拜的殿，堂上看的是江山",
+      "dissolve": 0,
+      "end": 1496
+    },
+    {
+      "start": 1496,
+      "clip": "42_2260",
+      "in_frame": 2384,
+      "height": 280,
+      "center": 252,
+      "top": 0,
+      "look": "red",
+      "note": "二是，留住他转身的停顿",
+      "dissolve": 0,
+      "end": 1568
+    },
+    {
+      "start": 1560,
+      "clip": "39_1370",
+      "in_frame": 2578,
+      "height": 292,
+      "center": 287,
+      "top": 0,
+      "look": "snow",
+      "note": "天下苍生，切到大雪里互相搀扶的百姓",
+      "dissolve": 8,
+      "end": 1613
+    },
+    {
+      "start": 1603,
+      "clip": "44_1790",
+      "in_frame": 1086,
+      "height": 331,
+      "center": 316,
+      "top": 0,
+      "look": "gate",
+      "note": "长桌在正中，暗示视点已进诏狱",
+      "dissolve": 10,
+      "end": 1639
+    },
+    {
+      "start": 1639,
+      "clip": "44_1882",
+      "in_frame": 142,
+      "height": 284,
+      "center": 262,
+      "top": 0,
+      "look": "gate",
+      "note": "好友问起海瑞的母亲与妻子",
+      "dissolve": 0,
+      "end": 1695
+    },
+    {
+      "start": 1685,
+      "clip": "44_1660",
+      "in_frame": 429,
+      "height": 293,
+      "center": 320,
+      "top": 0,
+      "look": "hall",
+      "note": "目的地是家乡，人已在路上",
+      "dissolve": 10,
+      "end": 1737
+    },
+    {
+      "start": 1737,
+      "clip": "44_1550",
+      "in_frame": 1626,
+      "height": 289,
+      "center": 342,
+      "top": 0,
+      "look": "gate",
+      "note": "海妻扶着母亲，始终看着送行的人",
+      "dissolve": 0,
+      "end": 1767
+    },
+    {
+      "start": 1767,
+      "clip": "45_0330",
+      "in_frame": 948,
+      "height": 281,
+      "center": 304,
+      "top": 0,
+      "look": "red",
+      "note": "奏报入画，读到雷州",
+      "dissolve": 0,
+      "end": 1828
+    },
+    {
+      "start": 1828,
+      "clip": "44_1660",
+      "in_frame": 2728,
+      "height": 326,
+      "center": 323,
+      "top": 0,
+      "look": "gate",
+      "note": "是难产，不直接呈现，只留下母亲的忧虑",
+      "dissolve": 0,
+      "end": 1866
+    },
+    {
+      "start": 1866,
+      "clip": "45_0330",
+      "in_frame": 1075,
+      "height": 288,
+      "center": 304,
+      "top": 0,
+      "look": "hall",
+      "note": "罪臣二字落在皇帝脸上",
+      "dissolve": 0,
+      "end": 1914
+    },
+    {
+      "start": 1914,
+      "clip": "43_1770",
+      "in_frame": 5,
+      "height": 290,
+      "center": 320,
+      "top": 0,
+      "look": "red",
+      "note": "罪臣二字，切到议他罪的百官",
+      "dissolve": 0,
+      "end": 1944
+    },
+    {
+      "start": 1944,
+      "clip": "45_0330",
+      "in_frame": 1212,
+      "height": 287,
+      "center": 333,
+      "top": 0,
+      "look": "red",
+      "note": "不能给她派郎中，让原声说清楚",
+      "dissolve": 0,
+      "end": 1996
+    },
+    {
+      "start": 1996,
+      "clip": "44_1660",
+      "in_frame": 1673,
+      "height": 336,
+      "center": 327,
+      "top": 0,
+      "look": "hall",
+      "note": "报出母子二字，码头空阔，亲人远行",
+      "dissolve": 0,
+      "end": 2038
+    },
+    {
+      "start": 2028,
+      "clip": "39_1592",
+      "in_frame": 109,
+      "height": 279,
+      "center": 320,
+      "top": 0,
+      "look": "hall",
+      "note": "回到新年，母亲笑着接下一拜",
+      "dissolve": 10,
+      "end": 2072
+    },
+    {
+      "start": 2072,
+      "clip": "39_1592",
+      "in_frame": 170,
+      "height": 282,
+      "center": 319,
+      "top": 0,
+      "look": "gate",
+      "note": "最后一个保字，夫妻还在同一幅画里",
+      "dissolve": 0,
+      "end": 2125
+    },
+    {
+      "start": 2113,
+      "clip": "44_1882",
+      "in_frame": 216,
+      "height": 287,
+      "center": 302,
+      "top": 0,
+      "look": "gate",
+      "note": "回到那杯尚未喝下的酒",
+      "dissolve": 12,
+      "end": 2224
+    },
+    {
+      "start": 2224,
+      "clip": "44_1882",
+      "in_frame": 499,
+      "height": 332,
+      "center": 320,
+      "top": 0,
+      "look": "gate",
+      "note": "在平安二字后才喝下",
+      "dissolve": 0,
+      "end": 2267
+    },
+    {
+      "start": 2267,
+      "clip": "44_1882",
+      "in_frame": 542,
+      "height": 326,
+      "center": 297,
+      "top": 0,
+      "look": "gate",
+      "note": "放下杯，海瑞一人留在光里",
+      "dissolve": 0,
+      "end": 2316
+    }
+  ],
+  "dialogue": [
+    [
+      4,
+      43,
+      "谁指使的海瑞"
+    ],
+    [
+      58,
+      94,
+      "没有人指使海瑞"
+    ],
+    [
+      115,
+      170,
+      "是谁指使的海瑞"
+    ],
+    [
+      177,
+      219,
+      "还有这些活着的人"
+    ],
+    [
+      234,
+      279,
+      "现在算是有了碗粥喝了"
+    ],
+    [
+      295,
+      329,
+      "夜间他们睡哪儿"
+    ],
+    [
+      348,
+      379,
+      "我也犯愁啊"
+    ],
+    [
+      383,
+      443,
+      "这么多人，哪有地方让他们睡呀"
+    ],
+    [
+      448,
+      503,
+      "大兴的百姓就是你的子民"
+    ],
+    [
+      535,
+      587,
+      "你让你的父母，让你的儿女"
+    ],
+    [
+      595,
+      617,
+      "住哪儿啊"
+    ],
+    [
+      621,
+      668,
+      "母亲，儿子不孝"
+    ],
+    [
+      669,
+      716,
+      "没能陪母亲在家过年"
+    ],
+    [
+      731,
+      766,
+      "我所能做的"
+    ],
+    [
+      768,
+      818,
+      "也只是救一人算一人"
+    ],
+    [
+      832,
+      868,
+      "上疏吧"
+    ],
+    [
+      886,
+      920,
+      "有了身孕"
+    ],
+    [
+      937,
+      985,
+      "自己要知道保重"
+    ],
+    [
+      1002,
+      1041,
+      "儿子不孝"
+    ],
+    [
+      1053,
+      1110,
+      "几天前他就送走了家人"
+    ],
+    [
+      1114,
+      1158,
+      "还买好了棺材"
+    ],
+    [
+      1177,
+      1258,
+      "他这是死谏呐，主子"
+    ],
+    [
+      1266,
+      1314,
+      "我海瑞上这道疏"
+    ],
+    [
+      1337,
+      1373,
+      "只为了两条"
+    ],
+    [
+      1383,
+      1454,
+      "一是我大明的江山社稷"
+    ],
+    [
+      1474,
+      1523,
+      "二是我大明的"
+    ],
+    [
+      1566,
+      1606,
+      "天下苍生"
+    ],
+    [
+      1621,
+      1697,
+      "太夫人和嫂夫人就要到广州了吧"
+    ],
+    [
+      1714,
+      1763,
+      "可海妻正有身孕"
+    ],
+    [
+      1771,
+      1820,
+      "在雷州到了产期"
+    ],
+    [
+      1829,
+      1859,
+      "是难产"
+    ],
+    [
+      1870,
+      1935,
+      "官府因海瑞是罪臣"
+    ],
+    [
+      1946,
+      1989,
+      "不能给她派郎中"
+    ],
+    [
+      2004,
+      2042,
+      "母子"
+    ],
+    [
+      2043,
+      2106,
+      "都未能保住"
+    ],
+    [
+      2133,
+      2159,
+      "来"
+    ],
+    [
+      2176,
+      2219,
+      "愿她们平平安安"
+    ]
+  ],
+  "quotes": [
+    [
+      112,
+      251,
+      "答案藏在",
+      "大兴的雪里",
+      "The answer lay",
+      "in the snow of Daxing."
+    ],
+    [
+      355,
+      510,
+      "一碗粥",
+      "挡不住一夜雪",
+      "A bowl of porridge",
+      "is no shelter from the snow."
+    ],
+    [
+      633,
+      715,
+      "这声不孝",
+      "还有下一次",
+      "He would ask forgiveness",
+      "once more."
+    ],
+    [
+      1030,
+      1153,
+      "上回是晚归",
+      "这回是送别",
+      "Once, he came home late.",
+      "Now he was saying goodbye."
+    ],
+    [
+      1311,
+      1467,
+      "满堂朱紫",
+      "一袭布衣",
+      "A court in scarlet.",
+      "One man in plain cloth."
+    ],
+    [
+      1612,
+      1737,
+      "这一杯酒",
+      "在奏报之前",
+      "They raised their cups",
+      "before the news arrived."
+    ],
+    [
+      2001,
+      2135,
+      "天下苍生里",
+      "也有他的妻儿",
+      "His wife and child, too,",
+      "were among the people."
+    ]
+  ],
+  "music_curve": [
+    [
+      0,
+      -3
+    ],
+    [
+      48,
+      -1
+    ],
+    [
+      93,
+      1
+    ],
+    [
+      125,
+      -1
+    ],
+    [
+      173,
+      2
+    ],
+    [
+      188,
+      -1
+    ],
+    [
+      257,
+      0
+    ],
+    [
+      300,
+      -2
+    ],
+    [
+      325,
+      -0.5
+    ],
+    [
+      400,
+      -1
+    ],
+    [
+      470,
+      0
+    ],
+    [
+      524,
+      1
+    ],
+    [
+      550,
+      -2
+    ],
+    [
+      621,
+      -1
+    ],
+    [
+      638,
+      -4
+    ],
+    [
+      715,
+      -1
+    ],
+    [
+      770,
+      -4
+    ],
+    [
+      818,
+      -1
+    ],
+    [
+      833,
+      -4
+    ],
+    [
+      870,
+      0
+    ],
+    [
+      900,
+      -3
+    ],
+    [
+      950,
+      -4
+    ],
+    [
+      995,
+      -2
+    ],
+    [
+      1020,
+      -3
+    ],
+    [
+      1050,
+      -1
+    ],
+    [
+      1140,
+      -2
+    ],
+    [
+      1165,
+      0.4
+    ],
+    [
+      1188,
+      -2
+    ],
+    [
+      1225,
+      1.6
+    ],
+    [
+      1260,
+      1
+    ],
+    [
+      1286,
+      -1
+    ],
+    [
+      1338,
+      -2
+    ],
+    [
+      1380,
+      0.3
+    ],
+    [
+      1442,
+      0
+    ],
+    [
+      1485,
+      -1
+    ],
+    [
+      1541,
+      2.4
+    ],
+    [
+      1571,
+      -1
+    ],
+    [
+      1600,
+      1
+    ],
+    [
+      1625,
+      -0.6
+    ],
+    [
+      1675,
+      0
+    ],
+    [
+      1750,
+      1
+    ],
+    [
+      1850,
+      1.2
+    ],
+    [
+      1950,
+      0
+    ],
+    [
+      2000,
+      1
+    ],
+    [
+      2050,
+      -2
+    ],
+    [
+      2100,
+      0
+    ],
+    [
+      2125,
+      1
+    ],
+    [
+      2175,
+      0.5
+    ],
+    [
+      2225,
+      2.4
+    ],
+    [
+      2275,
+      0.7
+    ]
+  ]
+}

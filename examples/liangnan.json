@@ -1,0 +1,899 @@
+{
+  "title": "两难",
+  "pack": {
+    "series": "大明王朝",
+    "series_en": "Great Ming Empire",
+    "title_en": "A DIVIDED DUTY",
+    "seal": "大明"
+  },
+  "fps": 25,
+  "frames": 1568,
+  "width": 1980,
+  "height": 1440,
+  "sources": {
+    "0212": {
+      "file": "clips/ep04_0212.mp4",
+      "episode": "E04",
+      "offset_seconds": 212
+    },
+    "0242": {
+      "file": "clips/ep04_0242.mp4",
+      "episode": "E04",
+      "offset_seconds": 242
+    },
+    "0810": {
+      "file": "clips/ep05_0810.mp4",
+      "episode": "E05",
+      "offset_seconds": 810
+    },
+    "0815": {
+      "file": "clips/ep22_0815.mp4",
+      "episode": "E22",
+      "offset_seconds": 815
+    },
+    "0920": {
+      "file": "clips/ep05_0920.mp4",
+      "episode": "E05",
+      "offset_seconds": 920
+    },
+    "1212": {
+      "file": "clips/ep05_1212.mp4",
+      "episode": "E05",
+      "offset_seconds": 1212
+    },
+    "2148": {
+      "file": "clips/ep03_2148.mp4",
+      "episode": "E03",
+      "offset_seconds": 2148
+    }
+  },
+  "audio": [
+    {
+      "start": 0,
+      "end": 108,
+      "clip": "0815",
+      "in_frame": 1594,
+      "db": 2,
+      "fade_in": 0.06,
+      "fade_out": 0.12,
+      "role": "对白",
+      "note": "海瑞报出决堤时地，问题暂缓"
+    },
+    {
+      "start": 108,
+      "end": 303,
+      "clip": "0212",
+      "in_frame": 515,
+      "db": -0.6,
+      "fade_in": 0.024,
+      "fade_out": 0.09,
+      "role": "对白",
+      "note": "胡宗宪问人，马宁远伏地"
+    },
+    {
+      "start": 303,
+      "end": 423,
+      "clip": "0242",
+      "in_frame": 72,
+      "db": -4.9,
+      "fade_in": 0.04,
+      "fade_out": 0.14,
+      "role": "对白",
+      "note": "部堂和阁老，两重牵连"
+    },
+    {
+      "start": 423,
+      "end": 556,
+      "clip": "0242",
+      "in_frame": 225,
+      "db": -1.7,
+      "fade_in": 0.08,
+      "fade_out": 0.2,
+      "role": "对白",
+      "note": "马宁远口中的失修"
+    },
+    {
+      "start": 556,
+      "end": 846,
+      "clip": "0242",
+      "in_frame": 1597,
+      "db": 1.7,
+      "fade_in": 0.21,
+      "fade_out": 0.14,
+      "role": "对白",
+      "note": "胡宗宪直斥拿人命换银子"
+    },
+    {
+      "start": 846,
+      "end": 902,
+      "clip": "1212",
+      "in_frame": 95,
+      "db": 2,
+      "fade_in": 0.05,
+      "fade_out": 0.1,
+      "role": "对白",
+      "note": "嘉靖问失修"
+    },
+    {
+      "start": 902,
+      "end": 998,
+      "clip": "1212",
+      "in_frame": 381,
+      "db": 2.9,
+      "fade_in": 0.09,
+      "fade_out": 0.14,
+      "role": "对白",
+      "note": "胡宗宪呈供状"
+    },
+    {
+      "start": 981,
+      "end": 1039,
+      "clip": "1212",
+      "in_frame": 1237,
+      "db": 5.4,
+      "fade_in": 0.14,
+      "fade_out": 0.32,
+      "role": "环境",
+      "note": "展开供状的纸响"
+    },
+    {
+      "start": 1046,
+      "end": 1130,
+      "clip": "1212",
+      "in_frame": 2932,
+      "db": 3,
+      "fade_in": 0.12,
+      "fade_out": 0.18,
+      "role": "对白",
+      "note": "皇帝向吕芳说供状内容"
+    },
+    {
+      "start": 1130,
+      "end": 1228,
+      "clip": "0815",
+      "in_frame": 1956,
+      "db": 3.7,
+      "fade_in": 0.06,
+      "fade_out": 0.12,
+      "role": "对白",
+      "note": "海瑞追问这件旧案的隐衷"
+    },
+    {
+      "start": 1228,
+      "end": 1450,
+      "clip": "0815",
+      "in_frame": 2054,
+      "db": -0.15,
+      "fade_in": 0.035,
+      "fade_out": 0.15,
+      "role": "对白",
+      "note": "胡宗宪指向调卷程序，保留完整答复"
+    },
+    {
+      "start": 1483,
+      "end": 1541,
+      "clip": "0815",
+      "in_frame": 2535,
+      "db": 4.5,
+      "fade_in": 0.3,
+      "fade_out": 0.32,
+      "role": "对白",
+      "note": "海瑞答承教，避开前段原剧过门乐"
+    },
+    {
+      "start": 67,
+      "end": 154,
+      "clip": "2148",
+      "in_frame": 509,
+      "db": -10,
+      "fade_in": 0.65,
+      "fade_out": 1,
+      "role": "环境",
+      "note": "第一轮浪打断回忆"
+    },
+    {
+      "start": 619,
+      "end": 807,
+      "clip": "2148",
+      "in_frame": 179,
+      "db": -12,
+      "fade_in": 0.55,
+      "fade_out": 1.25,
+      "role": "环境",
+      "note": "跳水和拉绳"
+    },
+    {
+      "start": 1382,
+      "end": 1492,
+      "clip": "2148",
+      "in_frame": 799,
+      "db": -11.4,
+      "fade_in": 0.75,
+      "fade_out": 0.8,
+      "role": "环境",
+      "note": "绳子还绷着，承教前收净"
+    }
+  ],
+  "video": [
+    {
+      "start": 0,
+      "clip": "0815",
+      "in_frame": 1594,
+      "height": 289,
+      "center": 265,
+      "top": 0,
+      "look": "hall",
+      "note": "先见被问的人，军帐火光",
+      "dissolve": 0,
+      "end": 47
+    },
+    {
+      "start": 47,
+      "clip": "0815",
+      "in_frame": 1641,
+      "height": 289,
+      "center": 262,
+      "top": 0,
+      "look": "hall",
+      "note": "海瑞说到九个县",
+      "dissolve": 0,
+      "end": 90
+    },
+    {
+      "start": 82,
+      "clip": "2148",
+      "in_frame": 528,
+      "height": 341,
+      "center": 318,
+      "top": 0,
+      "look": "river",
+      "note": "在决堤二字让水铺过整幅画面",
+      "dissolve": 8,
+      "end": 123
+    },
+    {
+      "start": 113,
+      "clip": "0212",
+      "in_frame": 357,
+      "height": 287,
+      "center": 320,
+      "top": 0,
+      "look": "red",
+      "note": "水退到月洞门，两人位置颠倒",
+      "dissolve": 10,
+      "end": 148
+    },
+    {
+      "start": 148,
+      "clip": "0212",
+      "in_frame": 555,
+      "height": 282,
+      "center": 384,
+      "top": 0,
+      "look": "hall",
+      "note": "说到指使切回追问者",
+      "dissolve": 0,
+      "end": 215
+    },
+    {
+      "start": 215,
+      "clip": "0212",
+      "in_frame": 622,
+      "height": 288,
+      "center": 316,
+      "top": 0,
+      "look": "red",
+      "note": "官员伏地，不肯说",
+      "dissolve": 0,
+      "end": 296
+    },
+    {
+      "start": 296,
+      "clip": "0242",
+      "in_frame": 75,
+      "height": 290,
+      "center": 384,
+      "top": 0,
+      "look": "hall",
+      "note": "第一层，担不起罪的人",
+      "dissolve": 0,
+      "end": 371
+    },
+    {
+      "start": 371,
+      "clip": "0810",
+      "in_frame": 8,
+      "height": 280,
+      "center": 346,
+      "top": 0,
+      "look": "hall",
+      "note": "阁老两字闪到严嵩本人",
+      "dissolve": 0,
+      "end": 401
+    },
+    {
+      "start": 401,
+      "clip": "0810",
+      "in_frame": 274,
+      "height": 284,
+      "center": 244,
+      "top": 0,
+      "look": "hall",
+      "note": "师生之间欲言又止",
+      "dissolve": 0,
+      "end": 423
+    },
+    {
+      "start": 423,
+      "clip": "0242",
+      "in_frame": 225,
+      "height": 288,
+      "center": 320,
+      "top": 0,
+      "look": "red",
+      "note": "回到堂内，第一次否认",
+      "dissolve": 0,
+      "end": 460
+    },
+    {
+      "start": 460,
+      "clip": "0242",
+      "in_frame": 262,
+      "height": 288,
+      "center": 322,
+      "top": 0,
+      "look": "hall",
+      "note": "马宁远说出替代说法",
+      "dissolve": 0,
+      "end": 532
+    },
+    {
+      "start": 532,
+      "clip": "0242",
+      "in_frame": 879,
+      "height": 286,
+      "center": 330,
+      "top": 0,
+      "look": "hall",
+      "note": "停在听者，消化那句话",
+      "dissolve": 0,
+      "end": 565
+    },
+    {
+      "start": 565,
+      "clip": "0242",
+      "in_frame": 1606,
+      "height": 286,
+      "center": 367,
+      "top": 0,
+      "look": "hall",
+      "note": "胡宗宪反驳，换正侧机位",
+      "dissolve": 0,
+      "end": 637
+    },
+    {
+      "start": 627,
+      "clip": "2148",
+      "in_frame": 184,
+      "height": 344,
+      "center": 322,
+      "top": 0,
+      "look": "river",
+      "note": "说命的时候人已离岸",
+      "dissolve": 10,
+      "end": 673
+    },
+    {
+      "start": 673,
+      "clip": "2148",
+      "in_frame": 276,
+      "height": 341,
+      "center": 319,
+      "top": 0,
+      "look": "river",
+      "note": "后方的人拉住绳子",
+      "dissolve": 0,
+      "end": 706
+    },
+    {
+      "start": 706,
+      "clip": "2148",
+      "in_frame": 327,
+      "height": 341,
+      "center": 317,
+      "top": 0,
+      "look": "foam",
+      "note": "俯瞰这笔钱的价码",
+      "dissolve": 0,
+      "end": 759
+    },
+    {
+      "start": 759,
+      "clip": "2148",
+      "in_frame": 1008,
+      "height": 336,
+      "center": 320,
+      "top": 0,
+      "look": "river",
+      "note": "雨里的胡宗宪看着浪头",
+      "dissolve": 0,
+      "end": 802
+    },
+    {
+      "start": 792,
+      "clip": "0242",
+      "in_frame": 1833,
+      "height": 269,
+      "center": 376,
+      "top": 0,
+      "look": "hall",
+      "note": "护着他们：怒斥落在本人",
+      "dissolve": 10,
+      "end": 837
+    },
+    {
+      "start": 837,
+      "clip": "1212",
+      "in_frame": 86,
+      "height": 286,
+      "center": 284,
+      "top": 0,
+      "look": "hall",
+      "note": "从质问别人切到被皇帝质问",
+      "dissolve": 0,
+      "end": 887
+    },
+    {
+      "start": 887,
+      "clip": "1212",
+      "in_frame": 136,
+      "height": 289,
+      "center": 311,
+      "top": 0,
+      "look": "red",
+      "note": "同一个人也跪在了堂下",
+      "dissolve": 0,
+      "end": 911
+    },
+    {
+      "start": 911,
+      "clip": "0920",
+      "in_frame": 1540,
+      "height": 313,
+      "center": 319,
+      "top": 0,
+      "look": "gate",
+      "note": "拉开，殿内群臣听见圣察",
+      "dissolve": 0,
+      "end": 940
+    },
+    {
+      "start": 940,
+      "clip": "1212",
+      "in_frame": 419,
+      "height": 285,
+      "center": 300,
+      "top": 0,
+      "look": "red",
+      "note": "跪呈供状",
+      "dissolve": 0,
+      "end": 984
+    },
+    {
+      "start": 984,
+      "clip": "1212",
+      "in_frame": 1236,
+      "height": 335,
+      "center": 320,
+      "top": 0,
+      "look": "edict",
+      "note": "翻纸的声音接上最后一个字",
+      "dissolve": 0,
+      "end": 1019
+    },
+    {
+      "start": 1019,
+      "clip": "1212",
+      "in_frame": 1644,
+      "height": 335,
+      "center": 320,
+      "top": 0,
+      "look": "edict",
+      "note": "翻动的供状遮住皇帝的目光",
+      "dissolve": 0,
+      "end": 1059
+    },
+    {
+      "start": 1059,
+      "clip": "1212",
+      "in_frame": 2945,
+      "height": 285,
+      "center": 370,
+      "top": 0,
+      "look": "hall",
+      "note": "让皇帝亲口说出失修",
+      "dissolve": 0,
+      "end": 1122
+    },
+    {
+      "start": 1122,
+      "clip": "1212",
+      "in_frame": 3008,
+      "height": 286,
+      "center": 332,
+      "top": 0,
+      "look": "red",
+      "note": "低头不辩解，海瑞先声入画",
+      "dissolve": 0,
+      "end": 1154
+    },
+    {
+      "start": 1144,
+      "clip": "0815",
+      "in_frame": 1970,
+      "height": 287,
+      "center": 388,
+      "top": 0,
+      "look": "hall",
+      "note": "海瑞原来的问题到此问完",
+      "dissolve": 10,
+      "end": 1228
+    },
+    {
+      "start": 1228,
+      "clip": "0815",
+      "in_frame": 2054,
+      "height": 287,
+      "center": 300,
+      "top": 0,
+      "look": "hall",
+      "note": "由总督亲口交代案卷去向",
+      "dissolve": 0,
+      "end": 1295
+    },
+    {
+      "start": 1295,
+      "clip": "1212",
+      "in_frame": 1706,
+      "height": 326,
+      "center": 320,
+      "top": 0,
+      "look": "edict",
+      "note": "由卷宗再看一次御前，两处说辞对照",
+      "dissolve": 0,
+      "end": 1339
+    },
+    {
+      "start": 1339,
+      "clip": "0815",
+      "in_frame": 2165,
+      "height": 269,
+      "center": 247,
+      "top": 0,
+      "look": "hall",
+      "note": "依法再查，回到答话的胡宗宪",
+      "dissolve": 0,
+      "end": 1403
+    },
+    {
+      "start": 1393,
+      "clip": "2148",
+      "in_frame": 709,
+      "height": 339,
+      "center": 315,
+      "top": 0,
+      "look": "foam",
+      "note": "人被写进了案卷，绳子还绷着",
+      "dissolve": 10,
+      "end": 1444
+    },
+    {
+      "start": 1444,
+      "clip": "2148",
+      "in_frame": 908,
+      "height": 340,
+      "center": 320,
+      "top": 0,
+      "look": "river",
+      "note": "在水里找仍在坚持的人",
+      "dissolve": 0,
+      "end": 1489
+    },
+    {
+      "start": 1479,
+      "clip": "0815",
+      "in_frame": 2531,
+      "height": 285,
+      "center": 385,
+      "top": 0,
+      "look": "hall",
+      "note": "承教二字保留原口型，先收雨声",
+      "dissolve": 10,
+      "end": 1530
+    },
+    {
+      "start": 1530,
+      "clip": "0815",
+      "in_frame": 2604,
+      "height": 287,
+      "center": 283,
+      "top": 0,
+      "look": "hall",
+      "note": "最后留给胡宗宪的目光",
+      "dissolve": 0,
+      "end": 1568
+    }
+  ],
+  "quotes": [
+    [
+      1,
+      134,
+      "海瑞问的旧案",
+      "胡宗宪也问过",
+      "Before Hai Rui asked,",
+      "Hu had asked the same question."
+    ],
+    [
+      306,
+      445,
+      "再问下去",
+      "恩师也难脱身",
+      "Press any further,",
+      "and his mentor would be implicated."
+    ],
+    [
+      631,
+      781,
+      "有人拿命堵堤",
+      "有人拿命换钱",
+      "Some risked their lives.",
+      "Others sold them."
+    ],
+    [
+      891,
+      1036,
+      "若他也倒下",
+      "谁来守浙江？",
+      "If Hu fell too,",
+      "who would defend Zhejiang?"
+    ],
+    [
+      1304,
+      1482,
+      "他没说出名字",
+      "却说了去哪里查",
+      "He gave no names.",
+      "He told Hai Rui where to look."
+    ]
+  ],
+  "dialogue": [
+    [
+      8,
+      45,
+      "今年五月"
+    ],
+    [
+      53,
+      100,
+      "九个县闸口决堤"
+    ],
+    [
+      110,
+      159,
+      "毁堤的事"
+    ],
+    [
+      166,
+      223,
+      "背后指使的是哪些人"
+    ],
+    [
+      252,
+      289,
+      "您不要问了"
+    ],
+    [
+      306,
+      361,
+      "部堂，您担不起这个罪"
+    ],
+    [
+      368,
+      419,
+      "阁老也会受到牵连"
+    ],
+    [
+      426,
+      466,
+      "堤不是毁的"
+    ],
+    [
+      471,
+      513,
+      "是属下们去年没有修好"
+    ],
+    [
+      514,
+      553,
+      "才酿成这场大灾"
+    ],
+    [
+      564,
+      626,
+      "他们拿你的命换银子"
+    ],
+    [
+      649,
+      730,
+      "拿浙江那么多百姓身家换钱"
+    ],
+    [
+      768,
+      837,
+      "你还得死心塌地地护着他们"
+    ],
+    [
+      850,
+      893,
+      "是不是河堤失修"
+    ],
+    [
+      906,
+      997,
+      "请皇上圣察"
+    ],
+    [
+      1052,
+      1128,
+      "写的都是河堤失修的详情"
+    ],
+    [
+      1143,
+      1223,
+      "是否另有隐衷"
+    ],
+    [
+      1239,
+      1295,
+      "这件事的案卷已经提交刑部"
+    ],
+    [
+      1297,
+      1337,
+      "依大明律法，如需再查"
+    ],
+    [
+      1342,
+      1377,
+      "必须呈报朝廷"
+    ],
+    [
+      1379,
+      1449,
+      "然后再去刑部调阅案卷"
+    ],
+    [
+      1503,
+      1530,
+      "承教"
+    ]
+  ],
+  "music_curve": [
+    [
+      0,
+      -0.3
+    ],
+    [
+      65,
+      0.5
+    ],
+    [
+      107,
+      1
+    ],
+    [
+      150,
+      -1
+    ],
+    [
+      234,
+      2
+    ],
+    [
+      250,
+      -1
+    ],
+    [
+      400,
+      -1
+    ],
+    [
+      428,
+      -2
+    ],
+    [
+      525,
+      0
+    ],
+    [
+      560,
+      0.6
+    ],
+    [
+      635,
+      0.6
+    ],
+    [
+      675,
+      -1.4
+    ],
+    [
+      750,
+      -1.9
+    ],
+    [
+      820,
+      -1
+    ],
+    [
+      846,
+      -3
+    ],
+    [
+      890,
+      -2
+    ],
+    [
+      975,
+      1
+    ],
+    [
+      1012,
+      2.4
+    ],
+    [
+      1045,
+      -0.8
+    ],
+    [
+      1125,
+      1
+    ],
+    [
+      1175,
+      1.6
+    ],
+    [
+      1230,
+      -0.4
+    ],
+    [
+      1300,
+      -2.4
+    ],
+    [
+      1398,
+      -1.8
+    ],
+    [
+      1450,
+      2.3
+    ],
+    [
+      1491,
+      -0.1
+    ],
+    [
+      1504,
+      -4
+    ],
+    [
+      1528,
+      -2
+    ],
+    [
+      1542,
+      1
+    ]
+  ]
+}
