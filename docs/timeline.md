@@ -1,5 +1,9 @@
 # 时间线契约
 
+六部的 `video` 均使用 **从 0 开始、含入不含出** 的成片帧区间。`catalog.json` 的章节则按人读的第几镜编号，从 **1** 开始。下方第一种时间线用于原声模板，第二种保留其他工程的剪辑信息。两种均可交给 `scripts/inspect_plan.py` 或在浏览器导出 CSV。
+
+## A · 原声混剪渲染计划
+
 可从 [《问君》](../examples/wenjun.json) 的一个镜头看起，也可运行 `python scripts/demo.py work/first` 后修改更短的 `work/first/plan.json`。
 
 ## 时间和路径
@@ -32,4 +36,20 @@
 
 `audio` 的时间字段和视频相同，但允许跨镜。`role` 可选 `对白`、`同期`、`环境`，`db` 为相对增益，`fade_in`、`fade_out` 以秒计。`music_curve` 按帧号递增给出 `[帧,相对dB]`，线性插值。乐曲不嵌入 JSON，每次初混用 `--bgm` 明确指定。
 
-三张示例表是纸面剪辑，不包含分离模型、原片或商业音乐。其音频切点记录的是**终混前**的素材关系，而非终混本身。重做需重新对齐和监听；仅回放已有终混时直接给 `render.py --audio` 音轨即可。
+《问君》《两难》《孤臣》的渲染计划，不包含分离模型、原片或商业音乐。其音频切点记录的是**终混前**的素材关系，而非终混本身。重做需重新对齐和监听；仅回放已有终混时直接给 `render.py --audio` 音轨即可。
+
+## B · 跨风格纸面剪辑
+
+`"format": "astra-paper/1"` 保留剪辑决策，不假设所有源片同帧率，也不捏造能自动重建的 11:8 工程。示例：[迟到的戒指](../examples/ring.json) / [算不清的账](../examples/ledger.json) / [抉择](../examples/wyd.json)。
+
+- `sources` 用片段 ID 映射到 `label`、`description`；不记录下载路径。每个 `video` 项含 `start, end, clip, in_seconds, note`。成片入出帧必须连续，`in_seconds` 按原栏目的片段或预告计秒，不能当作剧集时间。
+- 《迟到的戒指》：30 fps，`rate` 是倍速，`crop` 记裁切倍率、横向中心比例及顶部像素。最后的黑场边界只作为出点，不计第 30 镜。
+- 《算不清的账》：成片 25 fps，片源有 24、25、30 fps。`source_fps, in_frame, last_frame` 为**源片**帧率、起帧和末帧（末帧含）。`effect` 是原工程标记，ink1–4 为墨窗；`move` 与 `top_px` 记运镜和取景。时间码可复用，特效不是随 JSON 提供的素材。
+- 《抉择》：`match` 从 1 开始索引 `matches`，0 为叙事穿插。源入点直接基于原文件。每组 `keys` 是 960×540 取景格下的 [横向中心, 顶部, 宽度]，`rate: 0` 表示定格。
+- `sound` 为可选原声取段，起点及源入出点用秒，增益单位 dB；`captions` 为可选字幕，时间单位秒。没有的轨道不能当成静音，也不能由源画面自动推断。
+
+## 在库里复用
+
+先用 `python scripts/inspect_plan.py examples/ring.json` 看逐镜时间，再用 `python scripts/verify.py docs/media/ring.mp4 --plan examples/ring.json` 验证观看版。播放器可把六部逐镜表导成 UTF-8 CSV。CSV 便于对照和再排，完整取景参数见 JSON；它们都不是剪映、Premiere 或达芬奇的原生项目文件。
+
+《孤臣》例外：渲染计划的 `mix_notes` 对应 1566 重混版。保留的 `audio` 用于定位源对白，不能当干净人声。混音时必须提供经分离和对齐的 `--voice`，独立配乐另备，勿重用首版的增益曲线。

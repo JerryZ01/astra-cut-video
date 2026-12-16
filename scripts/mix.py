@@ -39,6 +39,8 @@ def main():
     if args.duck_db < 0:
         a.error("Use a nonnegative duck amount")
     p = load(args.plan, args.root, check_media=args.voice is None)
+    if p.get("mix_notes", {}).get("mode") == "separated_dialogue_and_new_score" and not args.voice:
+        a.error("This cut requires --voice with clean, aligned dialogue to avoid doubling the score")
     fps = p["fps"]
 
     def at(i):

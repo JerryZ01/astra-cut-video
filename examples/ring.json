@@ -1,0 +1,609 @@
+{
+  "format": "astra-paper/1",
+  "title": "迟到的戒指",
+  "fps": 30,
+  "frames": 1194,
+  "sources": {
+    "告白": {
+      "label": "339546",
+      "description": "tvN 栏目片段 · 告白"
+    },
+    "笑": {
+      "label": "339600",
+      "description": "tvN 栏目片段 · 笑"
+    },
+    "门": {
+      "label": "338208",
+      "description": "tvN 栏目片段 · 门"
+    },
+    "等": {
+      "label": "339564",
+      "description": "tvN 栏目片段 · 等"
+    },
+    "巷": {
+      "label": "339504",
+      "description": "tvN 栏目片段 · 巷"
+    },
+    "赶": {
+      "label": "339540",
+      "description": "tvN 栏目片段 · 赶"
+    }
+  },
+  "video": [
+    {
+      "start": 0,
+      "end": 41,
+      "clip": "告白",
+      "in_seconds": 0.036,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "低头，叫她的名字"
+    },
+    {
+      "start": 41,
+      "end": 84,
+      "clip": "告白",
+      "in_seconds": 1.57,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "她笑着转过来"
+    },
+    {
+      "start": 84,
+      "end": 127,
+      "clip": "告白",
+      "in_seconds": 3.63,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "开盒，露出红宝石"
+    },
+    {
+      "start": 127,
+      "end": 169,
+      "clip": "告白",
+      "in_seconds": 11.57,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "笑容停住"
+    },
+    {
+      "start": 169,
+      "end": 212,
+      "clip": "告白",
+      "in_seconds": 34.66,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "我喜欢你"
+    },
+    {
+      "start": 212,
+      "end": 254,
+      "clip": "笑",
+      "in_seconds": 7.93,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "切回饭桌的笑"
+    },
+    {
+      "start": 254,
+      "end": 297,
+      "clip": "笑",
+      "in_seconds": 67.39,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "低头没忍住"
+    },
+    {
+      "start": 297,
+      "end": 339,
+      "clip": "门",
+      "in_seconds": 5.62,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "早上，蓝门前"
+    },
+    {
+      "start": 339,
+      "end": 382,
+      "clip": "门",
+      "in_seconds": 18.07,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "她躲到他身后"
+    },
+    {
+      "start": 382,
+      "end": 424,
+      "clip": "等",
+      "in_seconds": 36.12,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "夜里还亮着灯"
+    },
+    {
+      "start": 424,
+      "end": 466,
+      "clip": "等",
+      "in_seconds": 25.53,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "手里的钟"
+    },
+    {
+      "start": 466,
+      "end": 509,
+      "clip": "等",
+      "in_seconds": 31.12,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "仰头闭眼"
+    },
+    {
+      "start": 509,
+      "end": 552,
+      "clip": "巷",
+      "in_seconds": 39.31,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "另一头，台阶上的人"
+    },
+    {
+      "start": 552,
+      "end": 594,
+      "clip": "赶",
+      "in_seconds": 91.48,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "两张票"
+    },
+    {
+      "start": 594,
+      "end": 637,
+      "clip": "赶",
+      "in_seconds": 90.59,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "人潮中低头等待"
+    },
+    {
+      "start": 637,
+      "end": 679,
+      "clip": "赶",
+      "in_seconds": 21.48,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "冲过玻璃门"
+    },
+    {
+      "start": 679,
+      "end": 700,
+      "clip": "赶",
+      "in_seconds": 96.9,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "车轮"
+    },
+    {
+      "start": 700,
+      "end": 721,
+      "clip": "赶",
+      "in_seconds": 109.77,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "抬眼"
+    },
+    {
+      "start": 721,
+      "end": 742,
+      "clip": "赶",
+      "in_seconds": 110.635,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "黄灯转红"
+    },
+    {
+      "start": 742,
+      "end": 763,
+      "clip": "赶",
+      "in_seconds": 127.84,
+      "rate": 1,
+      "crop": {
+        "scale": 1.39,
+        "center_x": 0.398,
+        "top_px": 171
+      },
+      "note": "红灯近切"
+    },
+    {
+      "start": 763,
+      "end": 805,
+      "clip": "告白",
+      "in_seconds": 4.48,
+      "rate": 0.8,
+      "crop": {
+        "scale": 1.35,
+        "center_x": 0.544,
+        "top_px": 84
+      },
+      "note": "圆形对切：红宝石"
+    },
+    {
+      "start": 805,
+      "end": 848,
+      "clip": "告白",
+      "in_seconds": 145.28,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "我爱你"
+    },
+    {
+      "start": 848,
+      "end": 895,
+      "clip": "告白",
+      "in_seconds": 148.62,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "她没说话"
+    },
+    {
+      "start": 895,
+      "end": 951,
+      "clip": "告白",
+      "in_seconds": 162.996,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "转向东龙，撤回告白"
+    },
+    {
+      "start": 951,
+      "end": 978,
+      "clip": "告白",
+      "in_seconds": 167.22,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "东龙没听明白"
+    },
+    {
+      "start": 978,
+      "end": 1025,
+      "clip": "告白",
+      "in_seconds": 168.78,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "这不是你的愿望吗"
+    },
+    {
+      "start": 1025,
+      "end": 1071,
+      "clip": "告白",
+      "in_seconds": 175.39,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "朋友笑开"
+    },
+    {
+      "start": 1071,
+      "end": 1114,
+      "clip": "告白",
+      "in_seconds": 181.55,
+      "rate": 1,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "端起杯子藏住表情"
+    },
+    {
+      "start": 1114,
+      "end": 1194,
+      "clip": "告白",
+      "in_seconds": 9.53,
+      "rate": 0.69,
+      "crop": {
+        "scale": 1,
+        "center_x": 0.5,
+        "top_px": 80
+      },
+      "note": "手离开，桌上只剩戒指"
+    }
+  ],
+  "sound": [
+    {
+      "start_seconds": 0,
+      "clip": "告白",
+      "in_seconds": 0.036,
+      "out_seconds": 1.39,
+      "db": 0,
+      "fade_in": 0.01,
+      "fade_out": 0.12,
+      "note": "德善啊"
+    },
+    {
+      "start_seconds": 1.22,
+      "clip": "告白",
+      "in_seconds": 18.87,
+      "out_seconds": 23.98,
+      "db": -1,
+      "fade_in": 0.24,
+      "fade_out": 0.32,
+      "note": "原本想在毕业时给你"
+    },
+    {
+      "start_seconds": 5.48,
+      "clip": "告白",
+      "in_seconds": 34.507,
+      "out_seconds": 36.82,
+      "db": 1,
+      "fade_in": 0.19,
+      "fade_out": 0.27,
+      "note": "喜欢你"
+    },
+    {
+      "start_seconds": 7.36,
+      "clip": "告白",
+      "in_seconds": 59.03,
+      "out_seconds": 75.21,
+      "db": -2,
+      "fade_in": 0.87,
+      "fade_out": 0.65,
+      "note": "校门和自习室；原配乐随声进"
+    },
+    {
+      "start_seconds": 22.96,
+      "clip": "告白",
+      "in_seconds": 80.045,
+      "out_seconds": 83.76,
+      "db": -1.3,
+      "fade_in": 0.52,
+      "fade_out": 0.38,
+      "note": "满脑子都是你"
+    },
+    {
+      "start_seconds": 26.2,
+      "clip": "告白",
+      "in_seconds": 144.645,
+      "out_seconds": 147.76,
+      "db": 1.2,
+      "fade_in": 0.48,
+      "fade_out": 0.47,
+      "note": "我爱你"
+    },
+    {
+      "start_seconds": 29.03,
+      "clip": "告白",
+      "in_seconds": 162.193,
+      "out_seconds": 164.942,
+      "db": 0,
+      "fade_in": 0.21,
+      "fade_out": 0.11,
+      "note": "转向朋友"
+    },
+    {
+      "start_seconds": 31.59,
+      "clip": "告白",
+      "in_seconds": 167.11,
+      "out_seconds": 168.22,
+      "db": 6,
+      "fade_in": 0.1,
+      "fade_out": 0.1,
+      "note": "什么"
+    },
+    {
+      "start_seconds": 32.56,
+      "clip": "告白",
+      "in_seconds": 168.74,
+      "out_seconds": 170.56,
+      "db": -1,
+      "fade_in": 0.09,
+      "fade_out": 0.14,
+      "note": "愿望"
+    },
+    {
+      "start_seconds": 34.16,
+      "clip": "告白",
+      "in_seconds": 175.383,
+      "out_seconds": 177.58,
+      "db": -8,
+      "fade_in": 0.06,
+      "fade_out": 0.14,
+      "note": "笑声"
+    },
+    {
+      "start_seconds": 35.75,
+      "clip": "告白",
+      "in_seconds": 179.72,
+      "out_seconds": 182.52,
+      "db": -14,
+      "fade_in": 0.15,
+      "fade_out": 2.19,
+      "note": "远去的笑声"
+    }
+  ],
+  "captions": [
+    {
+      "start_seconds": 0.49,
+      "end_seconds": 1.48,
+      "zh": "德善啊",
+      "en": "Deok-sun."
+    },
+    {
+      "start_seconds": 1.64,
+      "end_seconds": 3.96,
+      "zh": "本来想毕业那天给你的",
+      "en": "I meant to give this to you at graduation."
+    },
+    {
+      "start_seconds": 4.84,
+      "end_seconds": 5.94,
+      "zh": "现在才给你",
+      "en": "I’m only giving it to you now."
+    },
+    {
+      "start_seconds": 5.98,
+      "end_seconds": 7.29,
+      "zh": "我喜欢你",
+      "en": "I like you."
+    },
+    {
+      "start_seconds": 8.46,
+      "end_seconds": 10.31,
+      "zh": "为了和你一起上学",
+      "en": "Just to walk to school with you,"
+    },
+    {
+      "start_seconds": 10.39,
+      "end_seconds": 12.78,
+      "zh": "每天早上，我都在门口等一个多小时",
+      "en": "I’d wait over an hour at the gate every morning."
+    },
+    {
+      "start_seconds": 13.74,
+      "end_seconds": 16.43,
+      "zh": "你还没从自习室回来",
+      "en": "Until you got home from the study room,"
+    },
+    {
+      "start_seconds": 17.72,
+      "end_seconds": 20.09,
+      "zh": "我就担心得睡不着觉",
+      "en": "I was too worried to sleep."
+    },
+    {
+      "start_seconds": 21.77,
+      "end_seconds": 23.27,
+      "zh": "怎么还没回来？",
+      "en": "What’s taking her so long?"
+    },
+    {
+      "start_seconds": 23.73,
+      "end_seconds": 26.13,
+      "zh": "我满脑子想的都是你",
+      "en": "You were all I could think about."
+    },
+    {
+      "start_seconds": 27.34,
+      "end_seconds": 28.7,
+      "zh": "我爱你",
+      "en": "I love you."
+    },
+    {
+      "start_seconds": 30.52,
+      "end_seconds": 31.64,
+      "zh": "这下满意了吧，傻瓜",
+      "en": "Happy now, idiot?"
+    },
+    {
+      "start_seconds": 31.99,
+      "end_seconds": 32.84,
+      "zh": "什么呀？",
+      "en": "What do you mean?"
+    },
+    {
+      "start_seconds": 32.89,
+      "end_seconds": 34.27,
+      "zh": "你不是说，这是你的愿望吗？",
+      "en": "Isn’t this what you wished for?"
+    }
+  ]
+}

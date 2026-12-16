@@ -16,6 +16,8 @@ RATE = 48000
 
 def load(plan, root=None, check_media=True):
     p = json.loads(Path(plan).read_text(encoding="utf-8-sig"))
+    if p.get("format") == "astra-paper/1":
+        raise ValueError("Paper edit only: use inspect_plan.py, not the 11:8 renderer")
     root = (Path(root) if root else Path(plan).parent).resolve()
     fps, n = p["fps"], p["frames"]
     if (

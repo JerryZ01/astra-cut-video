@@ -26,8 +26,13 @@ private/
 *.vtt
 *.cube
 *.zip
-# The approved showcase is the only tracked movie.
+# Only explicitly approved, web-sized viewing copies.
 !docs/media/wenjun.mp4
+!docs/media/liangnan.mp4
+!docs/media/guchen.mp4
+!docs/media/ring.mp4
+!docs/media/ledger.mp4
+!docs/media/wyd.mp4
 .venv/
 __pycache__/
 *.py[cod]
